@@ -6,11 +6,10 @@ const Student = ({ students }) => {
   const [showCard, setShowCard] = useState(false);
   const navigate = useNavigate();
 
-  // --- Inline Styles ---
   const tableStyle = {
     width: '90%',
     margin: '40px auto',
-    borderCollapse: 'collapse', // Removes double borders
+    borderCollapse: 'collapse', 
     fontFamily: 'Arial, sans-serif',
     backgroundColor: '#fff',
     boxShadow: '0 2px 5px rgba(0,0,0,0.1)'
@@ -107,8 +106,8 @@ const Student = ({ students }) => {
             <hr style={{ border: '0.5px solid #eee' }} />
             <p><strong>Email:</strong> {students[value].email}</p>
             <p><strong>Phone:</strong> {students[value].phone}</p>
-            <p><strong>Subject:</strong> {students[value].subject}</p>
-            <p><strong>Marks:</strong> {students[value].marks}</p>
+            <p><strong>Field:</strong> {students[value].field}</p>
+            <p><strong>CGPA:</strong> {students[value].cgpa}</p>
           </div>
         </div>
       )}
