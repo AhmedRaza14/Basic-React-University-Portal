@@ -33,7 +33,7 @@ function App() {
     "name": "Maryam Noor",
     "email": "m.noor@example.com",
     "phone": "03455556677",
-    "marks": 3.88,
+    "cgpa": 3.88,
     "field": "Bio-Technology"
   },
   {
@@ -49,7 +49,7 @@ function App() {
     "name": "Dua Fatima",
     "email": "dua.f@example.com",
     "phone": "03117778899",
-    "marks": 2.95,
+    "cgpa": 2.95,
     "field": "English Linguistic"
   }
  ])
