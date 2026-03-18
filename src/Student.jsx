@@ -86,7 +86,7 @@ const Student = ({ students }) => {
         + Add New Student
       </button>
 
-      {/* Detail Modal Overlay */}
+      
       {showCard && students.length > 0 && (
         <div style={{
           position: 'fixed', top: 0, left: 0, width: '100%', height: '100%',

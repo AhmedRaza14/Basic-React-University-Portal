@@ -9,9 +9,11 @@ const navigate = useNavigate()
     const [phone,setPhone] = useState('')
     const [cgpa,setCgpa] = useState('')
     const [field,setField] = useState('')
-const handleSubmit = (e) => {
+
+
+    const handleSubmit = (e) => {
     e.preventDefault()
-    // Handle form submission logic here
+    
   const newUser = {
     id: Date.now(),
     name,
